@@ -1,16 +1,111 @@
-# React + Vite
+# Syamil Dhiyaul Haq — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal portfolio website built with React and Vite to showcase my background, technical skills, projects, certifications, and contact information.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Hello! I'm Syamil Dhiyaul Haq, an Informatics Engineering student at UIN Sunan Gunung Djati Bandung, Indonesia.
 
-## React Compiler
+I'm interested in Cybersecurity, Technology, and Software Development. This portfolio represents my learning journey, technical interests, and projects.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- Animated welcome and introduction screen.
+- Responsive navigation menu.
+- Personal profile and education section.
+- Technical skills and technology stack.
+- Project showcase.
+- Certifications section.
+- Contact and social media links.
+- Responsive layout for desktop, tablet, and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Framer Motion
+- Lucide React
+
+## Project Structure
+
+```text
+syamil-portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── About.jsx
+│   │   ├── Certifications.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Hero.jsx
+│   │   ├── IntroScreen.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── Projects.jsx
+│   │   └── Skills.jsx
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone this repository:
+
+```bash
+git clone https://github.com/syamildh03-cmd/syamil-portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd syamil-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+### Production Build
+
+Build the application:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Author
+
+**Syamil Dhiyaul Haq**
+
+- GitHub: [@syamildh03-cmd](https://github.com/syamildh03-cmd)
+- LinkedIn: [Syamil Dhiyaul Haq](https://www.linkedin.com/in/syamil-dhiyaul
